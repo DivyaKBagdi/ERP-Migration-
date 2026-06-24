@@ -1,0 +1,6 @@
+{
+  "name": "ERP Migration Workspace",
+  "description": "An interactive workstation for assessing, planning, and executing ERP database migrations to modern standards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
